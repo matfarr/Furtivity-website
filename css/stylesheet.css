@@ -1,0 +1,150 @@
+:root {
+  --furtivegold: #C09D72
+  --furtivepurple: #1E2343
+  --furtivered: #99003d
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url("../images/background.png");
+  font-family: 'Segoe UI'
+}
+
+p {
+    color: #FFF;
+}
+
+img {
+  width: 200px;
+  height: auto;
+}
+
+a:hover {
+    text-shadow: 0 0 10px #FFF;
+}
+
+nav {
+    background-color: #111;
+}
+
+nav ul {
+	list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+	color: #FFF;
+	font-size: 18px;
+	font-weight: 600;
+	text-decoration: none;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+}
+
+.title {
+    font-size: 144px;
+    color: #FFF;
+    text-shadow: 0 0 20px #111;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.hero-article p {
+    font-size: 24px;
+    margin: 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.centered {
+    /* imported */
+    max-width: 1400px; /* Required so the section doesn't span 100% width */
+    margin-inline: auto; /* Centers left and right without overriding top/bottom margins */
+    /* imported */
+    background-color: #111;
+    border-top: 5px solid #C09D72;
+    border-bottom: 5px solid #C09D72;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 3px dashed #222;
+}
+
+.second-content {
+    border-bottom: 3px dashed #222;
+}
+
+.article {
+    display: flex;
+    padding: 20px;
+}
+
+.article-text {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.article-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #C09D72;
+}
+
+.end-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.end-image img {
+    width: 100px;
+    height: auto;
+}
+
+footer {
+    background-color: #111;
+}
+
+footer ul {
+	list-style: none;
+    display: flex;
+}
+
+footer ul li a {
+	color: #FFF;
+	font-size: 18px;
+	font-weight: 600;
+	text-decoration: none;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+}
